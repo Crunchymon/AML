@@ -4,3 +4,6 @@ __pycache__/
 .ipynb_checkpoints/
 # over GitHub's 100 MB file limit
 portal/notes/Combined.pdf
+
+# personal study logs: kept local, never pushed
+my_logs/

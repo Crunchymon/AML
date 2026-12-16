@@ -1,6 +1,6 @@
 # Advanced Machine Learning (Sem 5): course vault
 
-Study material for AML. Open the repo folder as an Obsidian vault; the links between files are Obsidian `[[wikilinks]]`.
+Study material for AML. Open the repo folder as an Obsidian vault; the links between files are Obsidian wikilinks.
 
 ## Part 1: pulled content (kept as it came, sorted by source)
 

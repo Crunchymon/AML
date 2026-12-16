@@ -1,0 +1,508 @@
+[
+ {
+  "n": 1,
+  "kind": "Lecture",
+  "title": "Programming Paradigms, Traditional Programming, Artificial Intelligence, Machine ...",
+  "date": "2026-08-11",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1303zh226qdh",
+  "files": [
+   "Lecture_01_Whiteboard.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 2,
+  "kind": "Lecture",
+  "title": "Semi-Supervised Learning, Reinforcement Learning, Types of ML Tasks, Classificat ...",
+  "date": "2026-08-13",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/bt881vtvp90x",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 3,
+  "kind": "Lecture",
+  "title": "Python-Exploratory Data Analysis (EDA), Handling missing values, Outlier Detecti ...",
+  "date": "2026-08-18",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/p3secgk815ke",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 4,
+  "kind": "Lecture",
+  "title": "Linear Regression, Simple Linear Regression, Ordinary Least Squares (OLS)",
+  "date": "2026-08-20",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/szm5gwqxb47j",
+  "files": [
+   "Lecture_04_Whiteboard.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 5,
+  "kind": "Lecture",
+  "title": "Multiple Linear Regression, Normal Equation",
+  "date": "2026-08-25",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/rwtqhzs5g6ty",
+  "files": [
+   "Lecture_05_Whiteboard.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 6,
+  "kind": "Lecture",
+  "title": "Gradient Descent, Optimization, Gradient, Batch Gradient Descent, Learning Rate, ...",
+  "date": "2026-08-27",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/w3iz9pfys852",
+  "files": [
+   "Lecture_06_Whiteboard.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 7,
+  "kind": "Lecture",
+  "title": "Gradient Descent, Optimization, Gradient, Batch Gradient Descent, Learning Rate, ...",
+  "date": "2026-09-01",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/t683e750lm24",
+  "files": [
+   "Lecture_07_Whiteboard.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 8,
+  "kind": "Lecture",
+  "title": "Evaluation Metrics, Regression Metrics, Mean Absolute Error (MAE), Mean Absolute ...",
+  "date": "2026-09-03",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/p2gjzz1dnf6e",
+  "files": [
+   "Lecture_08_Whiteboard.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 9,
+  "kind": "Lecture",
+  "title": "Adjusted R-Squared Score, Classification Metrics, Accuracy, Confusion Matrix, Pr ...",
+  "date": "2026-09-08",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/x6lnxohaacgc",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 10,
+  "kind": "Lecture",
+  "title": "Model Tuning, Homoscedasticity, Independence of Errors, Multicollinearity, Popul ...",
+  "date": "2026-09-10",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/piltf0h2c6xj",
+  "files": [
+   "Lecture_10_Polynomial_Regression_and_LR_Assumptions.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 11,
+  "kind": "Lecture",
+  "title": "Feature Selection, Curse of Dimensionality, Filter Methods, Wrapper Methods, Var ...",
+  "date": "2026-09-15",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/qa41z5f4vjqa",
+  "files": [
+   "Lecture_11_Feature_Selection.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 12,
+  "kind": "Lecture",
+  "title": "Feature Extraction, Principal Component Analysis (PCA), Orthogonality, Covarianc ...",
+  "date": "2026-09-17",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/8yukc1k7824w",
+  "files": [
+   "Lecture_12_PCA.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 13,
+  "kind": "Lecture",
+  "title": "Regularization, Ridge Regression, Lasso Regression, Data Sparsity",
+  "date": "2026-09-22",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/vtuj0h6ugjzm",
+  "files": [
+   "Lecture_13_Regularization_Techniques.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 14,
+  "kind": "Lecture",
+  "title": "Time Series Modelling, Time Series Data, Time Series Components, Trend, Seasonal ...",
+  "date": "2026-09-24",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/gey9r66m2fsi",
+  "files": [
+   "Lecture_14_Time_Series_Analysis.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 15,
+  "kind": "Lecture",
+  "title": "Classification Models, Logistic Regression, Decision boundary, Sigmoid Function, ...",
+  "date": "2026-09-29",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/wz0zhsl0a7gg",
+  "files": [
+   "Lecture_15_Logistic_Regression.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 16,
+  "kind": "Lecture",
+  "title": "Binary Cross-Entropy, Multiclass Classification, OvR (One-vs-Rest), Multinomial  ...",
+  "date": "2026-10-01",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/maht6hxy6t91",
+  "files": [
+   "Lecture_16_Logistic_Regresssion_Part_2.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 17,
+  "kind": "Lecture",
+  "title": "Tree-Based Models, Decision Trees, CART Algorithm, Gini Index, Entropy in DT",
+  "date": "2026-10-06",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/ho5g733scw5q",
+  "files": [
+   "Lecture_17_Decision_Trees_I.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 18,
+  "kind": "Lecture",
+  "title": "Tree-Based Models, Decision Trees, CART Algorithm, Gini Index, Entropy in DT",
+  "date": "2026-10-08",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/nwrzfh5nwudz",
+  "files": [
+   "Lecture_18_Decision_Trees_Part_2.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 19,
+  "kind": "Lecture",
+  "title": "Tree-Based Models, Decision Trees, CART Algorithm, Gini Index, Entropy in DT",
+  "date": "2026-10-22",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/jjqzghgb28n9",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 20,
+  "kind": "Lecture",
+  "title": "Tree-Based Models, Decision Trees, CART Algorithm, Gini Index, Entropy in DT",
+  "date": "2026-11-03",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/gbrb4x7y1vad",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 21,
+  "kind": "Lecture",
+  "title": "Handling Overfitting in DT, Pruning in Decision Trees, Ensemble Models, Ensemble ...",
+  "date": "2026-11-05",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1segc85x7ff4",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 22,
+  "kind": "Lecture",
+  "title": "Random Forest",
+  "date": "2026-11-17",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/am2nz8p07ta1",
+  "files": [
+   "Lecture_22_Ensemble_Part_1.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 23,
+  "kind": "Lecture",
+  "title": "Boosting",
+  "date": "2026-11-19",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/4le157nr9vtr",
+  "files": [
+   "Lecture_23_Ensemble_Boosting_Models.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 24,
+  "kind": "Lecture",
+  "title": "Clustering, K-Means Clustering, Hard Clustering, Elbow Method, K-Means++",
+  "date": "2026-11-24",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/y3hwqlafzde6",
+  "files": [
+   "Lecture_24_K_Means.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 25,
+  "kind": "Lecture",
+  "title": "Clustering, K-Means Clustering, Elbow Method, Hard Clustering, K-Means++",
+  "date": "2026-11-26",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/j74qhi8zv8j7",
+  "files": [
+   "Lecture_25_DBSCAN.pdf"
+  ],
+  "links": []
+ },
+ {
+  "n": 26,
+  "kind": "Lecture",
+  "title": "Clustering, K-Means Clustering, Cluster Quality Assessment, Density-Based Cluste ...",
+  "date": "2026-12-01",
+  "url": "https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/79xorqxwolad",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 1,
+  "kind": "Lab_Lecture",
+  "title": "Lab -1",
+  "date": "2026-08-10",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/v261j8hqs9v6",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 2,
+  "kind": "Lab_Lecture",
+  "title": "Programming Paradigms, Traditional Programming, Artificial Intelligence, Machine ...",
+  "date": "2026-08-12",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/x9hy5ibr5ptc",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 3,
+  "kind": "Lab_Lecture",
+  "title": "Python-Exploratory Data Analysis (EDA), Handling missing values, Outlier Detecti ...",
+  "date": "2026-08-17",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/0c4y7o1x6s8v",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 4,
+  "kind": "Lab_Lecture",
+  "title": "Categorical Encoding, Label Encoding, Ordinal Encoding, One Hot Encoding, Binary ...",
+  "date": "2026-08-19",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/9zhfg7o1n705",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 5,
+  "kind": "Lab_Lecture",
+  "title": "Linear Regression, Simple Linear Regression, Ordinary Least Squares (OLS)",
+  "date": "2026-08-24",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jags7itrozwi",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 6,
+  "kind": "Lab_Lecture",
+  "title": "Multiple Linear Regression, Normal Equation, Gradient Descent, Optimization",
+  "date": "2026-08-26",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/yl2szvh0sl9w",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 7,
+  "kind": "Lab_Lecture",
+  "title": "Gradient, Batch Gradient Descent, Learning Rate, Epochs",
+  "date": "2026-08-31",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/857fn3uo7sx3",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 8,
+  "kind": "Lab_Lecture",
+  "title": "Stochastic Gradient Descent, Mini-batch Gradient Descent, Evaluation Metrics",
+  "date": "2026-09-02",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nmm4ke3zk3iu",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 9,
+  "kind": "Lab_Lecture",
+  "title": "Evaluation Metrics, Regression Metrics, Mean Absolute Error (MAE), Mean Absolute ...",
+  "date": "2026-09-07",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/bbvue9qot73n",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 10,
+  "kind": "Lab_Lecture",
+  "title": "Explained Variation, Adjusted R-Squared Score, Classification Metrics, Accuracy, ...",
+  "date": "2026-09-09",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/c6s3jkfmuahe",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 11,
+  "kind": "Lab_Lecture",
+  "title": "Polynomial Regression, Linear regression assumptions, Adjusted R-Squared Score,  ...",
+  "date": "2026-09-14",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/6hfatuswqt8r",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 12,
+  "kind": "Lab_Lecture",
+  "title": "Feature Selection, Feature Extraction, Curse of Dimensionality, Filter Methods,  ...",
+  "date": "2026-09-16",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jbl7agfpfy55",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 13,
+  "kind": "Lab_Lecture",
+  "title": "Principal Component Analysis (PCA), Orthogonality, Covariance Matrix, Eigen vect ...",
+  "date": "2026-09-21",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/klwm6n7blidv",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 14,
+  "kind": "Lab_Lecture",
+  "title": "Scree Plot, Regularization, Ridge Regression, Lasso Regression, Data Sparsity",
+  "date": "2026-09-23",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/y5go3tepnsnx",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 15,
+  "kind": "Lab_Lecture",
+  "title": "Scree Plot, Regularization, Ridge Regression, Lasso Regression, Data Sparsity",
+  "date": "2026-09-28",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jdbi0hmoyqe5",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 16,
+  "kind": "Lab_Lecture",
+  "title": "Time Series Modelling, Time Series Data, Time Series Components, Trend, Seasonal ...",
+  "date": "2026-09-30",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/4ai48u0b5py0",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 17,
+  "kind": "Lab_Lecture",
+  "title": "Moving Average (MA) Model, Classification Models, Logistic Regression, Decision  ...",
+  "date": "2026-10-05",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/vjc42sfx7925",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 18,
+  "kind": "Lab_Lecture",
+  "title": "Maximum Likelihood Estimation, Binary Cross-Entropy, Multiclass Classification,  ...",
+  "date": "2026-10-07",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/aqgunyirba51",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 19,
+  "kind": "Lab_Lecture",
+  "title": "Multinomial Logistic Regression, Softmax Function, Tree-Based Models, Decision T ...",
+  "date": "2026-10-19",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/v1smut5d2stz",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 20,
+  "kind": "Lab_Lecture",
+  "title": "Multinomial Logistic Regression, Softmax Function, Tree-Based Models, Decision T ...",
+  "date": "2026-10-21",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nojtub994x27",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 21,
+  "kind": "Lab_Lecture",
+  "title": "Multinomial Logistic Regression, Softmax Function, Tree-Based Models, Decision T ...",
+  "date": "2026-11-04",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/mxe9nx9am5ak",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 22,
+  "kind": "Lab_Lecture",
+  "title": "CART Algorithm, Gini Index, Entropy in DT, Handling Overfitting in DT, Pruning i ...",
+  "date": "2026-11-16",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/j3zvb0kzttf8",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 23,
+  "kind": "Lab_Lecture",
+  "title": "CART Algorithm, Gini Index, Entropy in DT, Handling Overfitting in DT, Pruning i ...",
+  "date": "2026-11-18",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/hcvslkypr84p",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 24,
+  "kind": "Lab_Lecture",
+  "title": "CART Algorithm, Gini Index, Entropy in DT, Handling Overfitting in DT, Pruning i ...",
+  "date": "2026-11-23",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/u906ddjbf2e7",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 25,
+  "kind": "Lab_Lecture",
+  "title": "Ensemble Models, Clustering, Ensemble methods, Ensemble Learning, Bagging, Rando ...",
+  "date": "2026-11-25",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/gibxfkmghro0",
+  "files": [],
+  "links": []
+ },
+ {
+  "n": 26,
+  "kind": "Lab_Lecture",
+  "title": "DBSCAN (Density-Based Spatial Clustering of Applications with Noise)",
+  "date": "2026-11-30",
+  "url": "https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/brkut4kj7dsv",
+  "files": [],
+  "links": []
+ }
+]

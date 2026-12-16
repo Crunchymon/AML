@@ -1,0 +1,19 @@
+{
+  "sem": "fj2b9gt1im6q",
+  "subjects": [
+    {
+      "key": "aml",
+      "course": "pz6ryvtph9zi",
+      "name": "AML - E (Advanced Machine Learning)",
+      "short": "AML",
+      "title_prefix": "AML |"
+    },
+    {
+      "key": "lab",
+      "course": "ikkfgdbw9xj4",
+      "name": "AML Lab 1 - E",
+      "short": "Lab",
+      "title_prefix": "AML |"
+    }
+  ]
+}

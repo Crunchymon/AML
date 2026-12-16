@@ -1,0 +1,85 @@
+Course  Outline:  Advanced  Machine  Learning  
+1.0   Course  Details 
+ Course  Title Advanced  Machine  Learning 
+Programme BTech  CS  &  AI   ·   BTech  CS  &  DS  (Batch  2024  —  NST) 
+Credits 4 Course  Code CSA333 
+Mode Regular  Classroom Period 11  weeks 
+Academic  Year  and  Semester 
+2026-27   |   Semester  5 Category  (Core/Audit) 
+Core 
+Instructor — LTP 2-0-4 
+2.0   Subject  Overview 
+ Facilitator's  Vision The  goal  is  to  help  students  move  beyond  just  "importing"  libraries  and  start  understanding  how  machine  learning  actually  works  under  the  hood.  By  building  every  algorithm  from  scratch  —  from  basic  regressions  to  advanced  clustering  like  GMMs  —  students  will  learn  the  logic  needed  to  solve  real-world  problems,  fix  broken  models,  and  handle  complex  data  like  time-series.  Instead  of  just  running  code,  they  will  gain  the  confidence  to  explain  why  a  model  works  and  the  skill  to  build  their  own  custom  solutions  from  the  ground  up. 
+Relevance  for  Students In  the  real  world,  companies  don't  just  hire  people  to  run  code;  they  hire  engineers  who  can  fix  models  when  they  break.  This  course  gives  you  that  edge  by  teaching  you  exactly  how  algorithms  work,  so  you  aren't  just  guessing  when  a  prediction  goes  wrong.  You  will  learn  how  to  handle  professional-grade  tasks  like  forecasting  stock  trends  with  time  series  or  finding  hidden  groups  in  messy  data  with  GMMs  —  skills  that  are  mandatory  for  high-paying  roles  in  data  science  and  finance.  Mastering  these  fundamentals  is  the  only  way  to  stand  out  in  interviews  and  truly  understand  advanced  AI  later  on. 
+Uniqueness  of  the  Programme 
+Most  courses  today  rush  into  Deep  Learning,  but  this  programme  is  different  because  it  stays  focused  on  mastering  the  fundamentals.  We  don't  just  use  libraries;  we  build  every  algorithm  from  scratch  using  NumPy  so  you  see  exactly  how  the  logic  turns  into  code.  It  is  also  unique  because  it  connects  topics  in  a  way  that  makes  sense  —  like  teaching  Time  Series  right  after  Regression  and  showing  how  GMMs  fix  the  specific  mistakes  that  K-Means  clustering  makes.  With  two  dedicated  labs  every  week,  you  get  double  the  hands-on  practice  compared  to  a  normal  course. 
+Pre-Requisites •  Good  understanding  of  Python  programming. •  Good  understanding  of  Linear  Algebra,  Probability,  and  Statistics. •  Prior  exposure  to  basic  Machine  Learning  concepts. 
+Intellectual  Goals  &  Guiding  Questions 
+•  From-Scratch  Mastery:  Can  you  write  the  actual  math  and  code  for  a  model  yourself  instead  of  just  "importing"  a  library? •  Understanding  the  "Why":  Why  does  a  model  sometimes  fail  on  new  data,  and  how  do  we  use  statistical  tests  to  prove  it  is  actually  working? •  Choosing  the  Right  Tool:  When  is  a  simple  linear  regression  enough,  and  when  do  you  really  need  the  extra  power  of  an  Decision  Tree? •  Solving  Complex  Patterns:  How  do  you  accurately  predict  future  trends  in  time-series  data  or  find  hidden  groups  when  the  data  points  overlap? 
+ 
+4  
+
+3.0   Educational  Objectives 
+ To  meet  the  programme  goals,  this  course  includes  "from-scratch"  coding  labs,  statistical  diagnostic  tests,  and  hands-on  projects  with  real-world  datasets.  Students  will  move  beyond  using  libraries  to  understanding  the  mathematical  mechanics  of  every  algorithm  they  build.  By  the  end  of  this  course,  students  will  be  able  to:  •  Understand:  Explain  the  mathematical  logic  behind  Linear  and  Logistic  Regression.  Describe  how  trend  and  seasonality  affect  time-series  data.  Understand  why  Gaussian  Mixture  Models  (GMM)  are  used  when  K-Means  clustering  fails  to  handle  overlapping  data. •  Apply:  Write  and  run  optimization  algorithms  like  Gradient  Descent  using  only  NumPy.   •  Analyze:  Break  down  model  errors  into  Bias  and  Variance  to  find  the  best  fit.  Identify  data  problems  like  Multicollinearity  using  the  Variance  Inflation  Factor  (VIF).  Inspect  residuals  to  verify  if  model  assumptions,  like  homoscedasticity,  are  actually  met. •  Evaluate:  Compare  the  performance  of  Logistic  Regression  versus  Decision  Trees for  specific  classification  tasks.  Evaluate  clustering  quality  using  tools  like  the  Silhouette  score  and  log-likelihood.  •  Create:  Design  a  complete  machine  learning  pipeline  that  includes  data  cleaning,  feature  selection,  and  model  tuning.  Create  a  custom  forecasting  system  for  a  real-world  time-series  dataset.  Develop  a  clustering  solution  that  can  handle  complex,  overlapping  groups  using  GMM. 
+4.0   Learning  Outcomes 
+ Domain Outcomes 
+Skills •  Algorithmic  Implementation:  Writing  core  machine  learning  algorithms,  such  as  Linear  Regression  and  Gaussian  Mixture  Models,  from  scratch  using  only  NumPy  without  relying  on  high-level  libraries. •  Professional  Forecasting:  Analyzing  time-series  data  to  identify  trends  and  seasonality,  and  using  ACF/PACF  plots  to  build  functional  ARIMA  forecasting  models. •  Advanced  Troubleshooting:  Using  diagnostic  tools  like  the  Variance  Inflation  Factor  (VIF)  and  residual  analysis  to  find  and  fix  issues  like  multicollinearity  or  biased  predictions. 
+Knowledge •  Mathematical  Logic:  Understanding  the  math  behind  how  the  decision  boundary  of  Logistic  Regression  is  created. •  Clustering  Mechanics:  Knowing  exactly  why  Gaussian  Mixture  Models  (GMM)  are  needed  to  handle  overlapping  data  where  K-Means  clustering  typically  fails. •  Optimization  Theory:  Deeply  understanding  how  Gradient  Descent  navigates  a  loss  function  to  find  the  most  accurate  parameters  for  a  model. 
+Attitudes  /  Values •  Statistical  Honesty:  Valuing  the  discipline  to  check  model  assumptions  and  residuals  rather  than  just  blindly  trusting  a  high  accuracy  score. •  Scientific  Skepticism:  Maintaining  a  constant  watch  for  "data  leakage"  or  hidden  biases  that  can  make  a  model  look  better  on  paper  than  it  is  in  real  life. •  Technical  Resilience:  Developing  the  patience  and  precision  required  to  debug  "from-scratch"  code  until  the  mathematical  logic  matches  the  results. 
+ 
+ 
+ 
+ 
+ 
+5  
+
+5.0   Programme  Outline 
+ Week Content Activity  /  Out-of-class Assignments  /  Assessments 
+1 
+Introduction  to  Artificial  Intelligence,  Machine  Learning,  Deep  Learning  ,  Supervised  Learning,  Unsupervised  Learning,  Reinforcement  Learning,   Regression,  Classification,  Clustering,  Machine  Learning  Project  Life  Cycle  (Problem  Definition,  Data  Collection,  Exploratory  Data  Analysis  (EDA),  Data  Preprocessing) 
+I n-class  prerequisite  knowledge  assessment. 
+P1:  Implement  EDA  and  Data  Preprocessing  from  scratch. 
+2–3 
+•  Machine  Learning  Project  Life  Cycle:  Feature  Engineering  Model  Selection  Hyperparameter  Tuning  Model  Training  Model  Testing  Model  Deployment  •  Simple  Linear  Regression  (SLR)  using  Ordinary  Least  Squares  (OLS)  •  Multiple  Linear  Regression  (MLR)  using  OLS  •  Gradient  Descent:  Mathematical  formulation  Loss  functions  Batch  GD  Stochastic  GD  Mini-batch  GD 
+•  Mathematics  behind  SLR  using  the  closed-form  solution.  •  Mathematical  intuition  behind  Batch,  Stochastic,  and  Mini-batch  Gradient  Descent. 
+P1:  Implement  SLR  from  scratch  using  NumPy.  P2:  Evaluate  models  using  MAE,  MSE,  and  R².  P1:  Implement  MLR  from  scratch.  P2:  Visualize  the  effect  of  learning  rate  on  Gradient  Descent  convergence. 
+4–5 
+Regression  Analysis  &  Assumptions:  TSS/RSS/ESS,  and  Linearity  assumptions. Feature  Selection  &  Regularization:  Filter/Wrapper  methods  and  Bias-Variance  Tradeoff. Dimensionality  Reduction  (Principal  Component  Analysis). 
+Model  Diagnostics:  Detecting  Multicollinearity  using  Variance  Inflation  Factor  (VIF). Shrinkage  Methods:  Geometric  intuition  of  Ridge  (L2)  and  Lasso  (L1)  regression. 
+P1:  Residual  analysis  and  Homoscedasticity  testing. P2:  Implementation  of  VIF  to  remove  redundant  features. P1:  Comparing  Lasso  vs.  Ridge  for  sparsity  creation. P2:  Sequential  Forward  Selection  implementation. 
+6 
+Time  Series  Foundations:  Trend,  seasonality,  noise,  and  ACF/PACF  intuition. Forecasting  Logic:  AR/MA. 
+Forecasting  Logic:  AR/MA P1:  Visual  pattern  spotting  and  decomposition  of  real  datasets. P2:  Fitting  basic  AR  and  MA  model  to  time  series  data. 
+7 
+Logistic  Regression  &  Multiclass:  Sigmoid  function,  Log  Loss,  and  Maximum  Likelihood  Estimation  (MLE). Classification  Strategies:  One-vs-Rest  (OvR)  and  Softmax  regression  approach. 
+Classification  Strategies:  One-vs-Rest  (OvR)  and  Softmax  regression  approach. 
+P1:  Coding  Logistic  Regression  from  scratch  via  MLE. P2:  Multi-class  classification  project  (e.g.,  Iris/MNIST). 
+6  
+
+8–9 
+Decision  Trees  (DT):  Intuition,  CART  algorithm,  and  Splitting  criteria  (Gini/Entropy). Random  Forest. 
+Tree  Management:  Understanding  overfitting,  feature  importance,  and  pruning  techniques. 
+P1:  Building  a  Decision  Tree  for  classification  and  regression. P2:  Visualizing  trees  and  implementing  Cost  Complexity  Pruning. 
+10 
+Clustering  (K-Means):  Geometric  intuition,  Elbow  method. K-Means++  Initialization. Gaussian  Mixture  Models  (GMM). 
+Limitations  of  K-Means:  Identifying  hard-clustering  failures  in  overlapping  or  non-spherical  data. 
+P1:  Implementing  K-Means  from  scratch  and  tracking  inertia. P2:  Cluster  quality  assessment  using  Silhouette  score. 
+11 
+Capstone  Integration:  End-to-end  machine  learning  pipeline  on  a  single  unified  dataset,  combining  regression,  time-series/PCA,  classification,  and  clustering. 
+Connecting  all  prior  techniques  on  one  dataset;  model-selection  rationale  across  families;  integrated  diagnostics  and  evaluation. 
+P1:  Build  a  complete  pipeline  from  scratch  —  data  cleaning,  feature  selection,  modeling,  and  evaluation  —  on  one  real  dataset. P2:  Integration  checklist  and  peer  code  review. 
+6.0   Evaluation  Criteria 
+ 
+7.0   Readings  and  References 
+Readings •  An  Introduction  to  Statistical  Learning  (ISLP)  —  Gareth  James  et  al.  Primary  text  for  understanding  the  theory  behind  Regression,  Classification,  and  Decision  Trees. •  Probabilistic  Machine  Learning:  An  Introduction  —  Kevin  Murphy.  Highly  recommended  for  the  intuition  behind  GMMs  and  soft  clustering. 
+Videos  /  Online •  Stanford  CS229:  Machine  Learning  (Andrew  Ng)  —  global  standard  for  learning  the  math  behind  Classical  Machine  Learning  Algorithms.   https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU  •  MIT  6.390:  Introduction  to  Machine  Learning  —  excellent  for  visualizing  how  Linear  and  Logistic  Regression  work  and  understanding  probability  foundations. •  NPTEL  –  Machine  Learning  (IIT  Kharagpur/Madras)  —  great  for  the  academic  rigor  needed  for  Advanced  Machine  Learning  Algorithms https://www.youtube.com/playlist?list=PL1xHD4vteKYVpaIiy295pg6_SY5qznc77 
+Other  Resources •  Statsmodels  Documentation:  specifically  the  tsa  module  for  implementing  AR  and  MA  models  and  interpreting  ACF/PACF  plots. •  Scikit-learn  User  Guide:  for  understanding  the  Scikit-learn  library.. •  UCI  Machine  Learning  Repository:  main  source  for  real-world  datasets  used  in  clustering  and  time-series  labs. •  Google  Colab  /  Jupyter  Notebooks:  required  for  all  lab  assignments  and  "from-scratch"  coding  tasks. 
+7  
+Function 
+%  Weightage 
+Notes 
+In-class  and  Post-class  Assignments  5%   
+Contest  10%   
+Projects  +  Viva   20%  
+Mid  Semester 25%  
+End  Semester 40%  

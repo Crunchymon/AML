@@ -1,0 +1,2835 @@
+{
+ "rows": [
+  {
+   "file": "quizzes/Quiz_01_Semi_Supervised_Learning.md",
+   "q": 1,
+   "sub": "1.1",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_01_Semi_Supervised_Learning.md",
+   "q": 2,
+   "sub": "1.2",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA.md",
+   "q": 1,
+   "sub": "1.3",
+   "xp": 3.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA.md",
+   "q": 2,
+   "sub": "1.2",
+   "xp": 3.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "2.3"
+   ]
+  },
+  {
+   "file": "quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA.md",
+   "q": 3,
+   "sub": "1.3",
+   "xp": 3.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA.md",
+   "q": 4,
+   "sub": "1.3",
+   "xp": 3.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA.md",
+   "q": 5,
+   "sub": "1.3",
+   "xp": 3.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "3.3"
+   ]
+  },
+  {
+   "file": "quizzes/Quiz_03_Linear_Regression.md",
+   "q": 1,
+   "sub": "2.1",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_03_Linear_Regression.md",
+   "q": 2,
+   "sub": "2.1",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_03_Linear_Regression.md",
+   "q": 3,
+   "sub": "2.1",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_03_Linear_Regression.md",
+   "q": 4,
+   "sub": "2.1",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_03_Linear_Regression.md",
+   "q": 5,
+   "sub": "2.1",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_04_Multiple_Linear_Regression.md",
+   "q": 1,
+   "sub": "2.2",
+   "xp": 2.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_04_Multiple_Linear_Regression.md",
+   "q": 2,
+   "sub": "2.2",
+   "xp": 2.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_04_Multiple_Linear_Regression.md",
+   "q": 3,
+   "sub": "2.2",
+   "xp": 2.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_04_Multiple_Linear_Regression.md",
+   "q": 4,
+   "sub": "2.2",
+   "xp": 2.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 1,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 2,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 3,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 4,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 5,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 6,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 7,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 8,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 9,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 10,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 11,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 12,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 13,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 14,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 15,
+   "sub": "2.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 16,
+   "sub": "2.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 17,
+   "sub": "2.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 18,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 19,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 20,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 21,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 22,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 23,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 24,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 25,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 26,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 27,
+   "sub": "2.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 28,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 29,
+   "sub": "2.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 30,
+   "sub": "2.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "3.1"
+   ]
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 31,
+   "sub": "2.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 32,
+   "sub": "2.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 33,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 34,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_05_Gradient_Descent.md",
+   "q": 35,
+   "sub": "2.3",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 1,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 2,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 3,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 4,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 5,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 6,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 7,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 8,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 9,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 10,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 11,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 12,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 13,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 14,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 15,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 16,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 17,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_06_Evaluation_Metrics.md",
+   "q": 18,
+   "sub": "2.4",
+   "xp": 2.5555555555555554,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_07_Adjusted_R_Squared_Score.md",
+   "q": 1,
+   "sub": "2.4",
+   "xp": 4.333333333333333,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_07_Adjusted_R_Squared_Score.md",
+   "q": 2,
+   "sub": "2.5",
+   "xp": 4.333333333333333,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_07_Adjusted_R_Squared_Score.md",
+   "q": 3,
+   "sub": "2.5",
+   "xp": 4.333333333333333,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_07_Adjusted_R_Squared_Score.md",
+   "q": 4,
+   "sub": "2.5",
+   "xp": 4.333333333333333,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_07_Adjusted_R_Squared_Score.md",
+   "q": 5,
+   "sub": "2.5",
+   "xp": 4.333333333333333,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_07_Adjusted_R_Squared_Score.md",
+   "q": 6,
+   "sub": "2.4",
+   "xp": 4.333333333333333,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 1,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 2,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 3,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 4,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 5,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 6,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 7,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 8,
+   "sub": "3.1",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "2.2"
+   ]
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 9,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 10,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 11,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 12,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 13,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_08_Model_Tuning.md",
+   "q": 14,
+   "sub": "3.2",
+   "xp": 3.7142857142857144,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_09_Feature_Selection.md",
+   "q": 1,
+   "sub": "3.3",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 1,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 2,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 3,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 4,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 5,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 6,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 7,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 8,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 9,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 10,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 11,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 12,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_10_Feature_Extraction.md",
+   "q": 13,
+   "sub": "3.4",
+   "xp": 3.076923076923077,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 1,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "3.2"
+   ]
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 2,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 3,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 4,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 5,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 6,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 7,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 8,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 9,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 10,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 11,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 12,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 13,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 14,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 15,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_11_Regularization.md",
+   "q": 16,
+   "sub": "3.5",
+   "xp": 2.75,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_12_Time_Series_Modelling.md",
+   "q": 1,
+   "sub": "4.1",
+   "xp": 2.25,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_12_Time_Series_Modelling.md",
+   "q": 2,
+   "sub": "4.1",
+   "xp": 2.25,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "3.2"
+   ]
+  },
+  {
+   "file": "quizzes/Quiz_12_Time_Series_Modelling.md",
+   "q": 3,
+   "sub": "4.1",
+   "xp": 2.25,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_12_Time_Series_Modelling.md",
+   "q": 4,
+   "sub": "4.1",
+   "xp": 2.25,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_12_Time_Series_Modelling.md",
+   "q": 5,
+   "sub": "4.2",
+   "xp": 2.25,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_12_Time_Series_Modelling.md",
+   "q": 6,
+   "sub": "4.1",
+   "xp": 2.25,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_12_Time_Series_Modelling.md",
+   "q": 7,
+   "sub": "4.2",
+   "xp": 2.25,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_12_Time_Series_Modelling.md",
+   "q": 8,
+   "sub": "4.1",
+   "xp": 2.25,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 1,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 2,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 3,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 4,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 5,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 6,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 7,
+   "sub": "5.2",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 8,
+   "sub": "5.2",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 9,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 10,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 11,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 12,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 13,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 14,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 15,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 16,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 17,
+   "sub": "5.2",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "3.5"
+   ]
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 18,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 19,
+   "sub": "5.2",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 20,
+   "sub": "5.2",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 21,
+   "sub": "5.2",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 22,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 23,
+   "sub": "5.2",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 24,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 25,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 26,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 27,
+   "sub": "5.1",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_13_Classification_Models.md",
+   "q": 28,
+   "sub": "5.2",
+   "xp": 2.9285714285714284,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_14_Binary_Cross_Entropy.md",
+   "q": 1,
+   "sub": "5.2",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_14_Binary_Cross_Entropy.md",
+   "q": 2,
+   "sub": "5.2",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_14_Binary_Cross_Entropy.md",
+   "q": 3,
+   "sub": "5.2",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_14_Binary_Cross_Entropy.md",
+   "q": 4,
+   "sub": "5.2",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "3.5"
+   ]
+  },
+  {
+   "file": "quizzes/Quiz_14_Binary_Cross_Entropy.md",
+   "q": 5,
+   "sub": "5.2",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_14_Binary_Cross_Entropy.md",
+   "q": 6,
+   "sub": "5.2",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_14_Binary_Cross_Entropy.md",
+   "q": 7,
+   "sub": "5.2",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Quiz_14_Binary_Cross_Entropy.md",
+   "q": 8,
+   "sub": "5.2",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 1,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 2,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 3,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 4,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 5,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 6,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 7,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 8,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 9,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 10,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "1.3"
+   ]
+  },
+  {
+   "file": "quizzes/Lab_Quiz_01_Feature_Selection.md",
+   "q": 11,
+   "sub": "3.3",
+   "xp": 2.1818181818181817,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_02_Multinomial_Logistic_Regression.md",
+   "q": 1,
+   "sub": "6.1",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_02_Multinomial_Logistic_Regression.md",
+   "q": 2,
+   "sub": "6.1",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_02_Multinomial_Logistic_Regression.md",
+   "q": 3,
+   "sub": "6.1",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_02_Multinomial_Logistic_Regression.md",
+   "q": 4,
+   "sub": "6.1",
+   "xp": 3.5,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "6.2"
+   ]
+  },
+  {
+   "file": "quizzes/Lab_Quiz_03_CART_Algorithm.md",
+   "q": 1,
+   "sub": "6.1",
+   "xp": 5.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_03_CART_Algorithm.md",
+   "q": 2,
+   "sub": "6.1",
+   "xp": 5.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_03_CART_Algorithm.md",
+   "q": 3,
+   "sub": "6.1",
+   "xp": 5.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_03_CART_Algorithm.md",
+   "q": 4,
+   "sub": "6.1",
+   "xp": 5.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_03_CART_Algorithm.md",
+   "q": 5,
+   "sub": "6.1",
+   "xp": 5.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_03_CART_Algorithm.md",
+   "q": 6,
+   "sub": "6.1",
+   "xp": 5.0,
+   "type": "MCQ",
+   "exam": null,
+   "also": [
+    "6.2"
+   ]
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 1,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 2,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 3,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 4,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 5,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 6,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 7,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 8,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 9,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "quizzes/Lab_Quiz_04_Ensemble_Models.md",
+   "q": 10,
+   "sub": "6.4",
+   "xp": 4.6,
+   "type": "MCQ",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 1,
+   "sub": "3.3",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 2,
+   "sub": "3.3",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 3,
+   "sub": "3.2",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 4,
+   "sub": "3.2",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 5,
+   "sub": "3.2",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 6,
+   "sub": "3.1",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 7,
+   "sub": "3.3",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 8,
+   "sub": "2.3",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 9,
+   "sub": "2.3",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 10,
+   "sub": "2.2",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 11,
+   "sub": "1.3",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 12,
+   "sub": "2.1",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": [
+    "2.3",
+    "3.2"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 13,
+   "sub": "1.2",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 14,
+   "sub": "2.3",
+   "xp": 1.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 15,
+   "sub": "3.1",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 16,
+   "sub": "3.1",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 17,
+   "sub": "2.4",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 18,
+   "sub": "2.4",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 19,
+   "sub": "2.4",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 20,
+   "sub": "2.3",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 21,
+   "sub": "2.2",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 22,
+   "sub": "2.1",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 23,
+   "sub": "2.2",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": [
+    "2.1"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 24,
+   "sub": "2.1",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 25,
+   "sub": "1.3",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 26,
+   "sub": "2.5",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 27,
+   "sub": "2.3",
+   "xp": 3.0,
+   "type": "MCQ",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 28,
+   "sub": "2.4",
+   "xp": 3.0,
+   "type": "numeric",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 29,
+   "sub": "2.4",
+   "xp": 3.0,
+   "type": "numeric",
+   "exam": "C1",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Contest_1_2024_Batch.md",
+   "q": 30,
+   "sub": "3.2",
+   "xp": 3.0,
+   "type": "numeric",
+   "exam": "C1",
+   "also": [
+    "2.4"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co.md",
+   "q": 1,
+   "sub": "5.1",
+   "xp": 40,
+   "type": "coding",
+   "exam": "MS",
+   "also": [
+    "2.5"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co.md",
+   "q": 2,
+   "sub": "1.3",
+   "xp": 80,
+   "type": "coding",
+   "exam": "MS",
+   "also": [
+    "5.1",
+    "2.5",
+    "8.1"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co.md",
+   "q": 3,
+   "sub": "2.1",
+   "xp": 80,
+   "type": "coding",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co.md",
+   "q": 4,
+   "sub": "5.2",
+   "xp": 120,
+   "type": "coding",
+   "exam": "MS",
+   "also": [
+    "3.4",
+    "2.3",
+    "8.1"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 1,
+   "sub": "3.2",
+   "xp": 6.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 2,
+   "sub": "5.3",
+   "xp": 6.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": [
+    "5.1",
+    "5.2",
+    "3.1"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 3,
+   "sub": "1.3",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 4,
+   "sub": "3.3",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 5,
+   "sub": "2.2",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 6,
+   "sub": "2.3",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 7,
+   "sub": "1.2",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 8,
+   "sub": "1.1",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 9,
+   "sub": "3.5",
+   "xp": 6.0,
+   "type": "numeric",
+   "exam": "MS",
+   "also": [
+    "3.2"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 10,
+   "sub": "3.3",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 11,
+   "sub": "2.5",
+   "xp": 6.0,
+   "type": "numeric",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 12,
+   "sub": "2.5",
+   "xp": 6.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 13,
+   "sub": "2.5",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 14,
+   "sub": "2.1",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 15,
+   "sub": "3.4",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": [
+    "1.3"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 16,
+   "sub": "3.5",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 17,
+   "sub": "2.4",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 18,
+   "sub": "4.1",
+   "xp": 2.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": [
+    "4.2"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 19,
+   "sub": "3.2",
+   "xp": 6.0,
+   "type": "numeric",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 20,
+   "sub": "3.2",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": [
+    "3.5"
+   ]
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 21,
+   "sub": "2.3",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 22,
+   "sub": "3.3",
+   "xp": 6.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 23,
+   "sub": "5.2",
+   "xp": 6.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": []
+  },
+  {
+   "file": "contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC.md",
+   "q": 24,
+   "sub": "3.1",
+   "xp": 4.0,
+   "type": "MCQ",
+   "exam": "MS",
+   "also": [
+    "4.1"
+   ]
+  },
+  {
+   "file": "assignments/AML_01_CN_lab_ALB_Section_E.md",
+   "q": 1,
+   "sub": "none",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_01_Python_Exploratory_Data_Analysis_EDA_Handling_miss.md",
+   "q": 1,
+   "sub": "1.3",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_02_Python_Exploratory_Data_Analysis_EDA_Handling_miss_part2.md",
+   "q": 1,
+   "sub": "1.3",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_03_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc.md",
+   "q": 1,
+   "sub": "2.3",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2.md",
+   "q": 1,
+   "sub": "2.1",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2.md",
+   "q": 2,
+   "sub": "2.1",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2.md",
+   "q": 3,
+   "sub": "2.4",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2.md",
+   "q": 4,
+   "sub": "2.2",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": [
+    "1.3"
+   ]
+  },
+  {
+   "file": "assignments/Lab_05_Stochastic_Gradient_Descent_Mini_batch_Gradient_De.md",
+   "q": 1,
+   "sub": "2.3",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_06_Stochastic_Gradient_Descent_Mini_batch_Gradient_De_part2.md",
+   "q": 1,
+   "sub": "2.3",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_07_Evaluation_Metrics_Regression_Metrics_Mean_Absolut.md",
+   "q": 1,
+   "sub": "2.4",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_08_Evaluation_Metrics_Regression_Metrics_Mean_Absolut_part2.md",
+   "q": 1,
+   "sub": "2.4",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_09_Polynomial_Regression_Linear_regression_assumption.md",
+   "q": 1,
+   "sub": "3.1",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_09_Polynomial_Regression_Linear_regression_assumption.md",
+   "q": 2,
+   "sub": "3.1",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_10_Polynomial_Regression_Linear_regression_assumption_part2.md",
+   "q": 1,
+   "sub": "3.2",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_10_Polynomial_Regression_Linear_regression_assumption_part2.md",
+   "q": 2,
+   "sub": "3.2",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_11_Feature_Selection_Curse_of_Dimensionality_Filter_M.md",
+   "q": 1,
+   "sub": "3.3",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_12_Feature_Selection_Curse_of_Dimensionality_Filter_M_part2.md",
+   "q": 1,
+   "sub": "3.4",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_13_Principal_Component_Analysis_PCA_Orthogonality_Cov.md",
+   "q": 1,
+   "sub": "3.4",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_14_Scree_Plot_Regularization_Ridge_Regression_Lasso_R.md",
+   "q": 1,
+   "sub": "3.5",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_15_Time_Series_Modelling_Time_Series_Data_Time_Series.md",
+   "q": 1,
+   "sub": "4.2",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_15_Time_Series_Modelling_Time_Series_Data_Time_Series.md",
+   "q": 2,
+   "sub": "4.1",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_16_Time_Series_Modelling_Time_Series_Data_Time_Series_part2.md",
+   "q": 1,
+   "sub": "4.1",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_16_Time_Series_Modelling_Time_Series_Data_Time_Series_part2.md",
+   "q": 2,
+   "sub": "4.1",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_17_Moving_Average_MA_Model_Classification_Models_Logi.md",
+   "q": 1,
+   "sub": "5.1",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_18_Multinomial_Logistic_Regression_Softmax_Function_T.md",
+   "q": 1,
+   "sub": "6.1",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  },
+  {
+   "file": "assignments/Lab_19_CART_Algorithm_Gini_Index_Entropy_in_DT_Handling_O.md",
+   "q": 1,
+   "sub": "6.1",
+   "xp": 20,
+   "type": "coding",
+   "exam": null,
+   "also": [
+    "2.5"
+   ]
+  },
+  {
+   "file": "assignments/Lab_19_CART_Algorithm_Gini_Index_Entropy_in_DT_Handling_O.md",
+   "q": 2,
+   "sub": "6.2",
+   "xp": 40,
+   "type": "coding",
+   "exam": null,
+   "also": []
+  }
+ ],
+ "summary": {
+  "1.1": {
+   "questions": 2,
+   "xp": 6.0,
+   "types": {
+    "MCQ": 2
+   },
+   "exam": {
+    "MS": 1
+   },
+   "exam_xp": 2.0
+  },
+  "1.2": {
+   "questions": 4,
+   "xp": 10.6,
+   "types": {
+    "MCQ": 4
+   },
+   "exam": {
+    "C1": 1,
+    "MS": 1
+   },
+   "exam_xp": 3.0
+  },
+  "1.3": {
+   "questions": 10,
+   "xp": 141.4,
+   "types": {
+    "MCQ": 7,
+    "coding": 3
+   },
+   "exam": {
+    "C1": 2,
+    "MS": 2
+   },
+   "exam_xp": 87.0
+  },
+  "2.1": {
+   "questions": 12,
+   "xp": 189.0,
+   "types": {
+    "MCQ": 9,
+    "coding": 3
+   },
+   "exam": {
+    "C1": 3,
+    "MS": 2
+   },
+   "exam_xp": 89.0
+  },
+  "2.2": {
+   "questions": 17,
+   "xp": 88.71428571428572,
+   "types": {
+    "MCQ": 16,
+    "coding": 1
+   },
+   "exam": {
+    "C1": 3,
+    "MS": 1
+   },
+   "exam_xp": 9.0
+  },
+  "2.3": {
+   "questions": 37,
+   "xp": 176.28571428571422,
+   "types": {
+    "MCQ": 34,
+    "coding": 3
+   },
+   "exam": {
+    "C1": 5,
+    "MS": 2
+   },
+   "exam_xp": 16.0
+  },
+  "2.4": {
+   "questions": 29,
+   "xp": 150.66666666666669,
+   "types": {
+    "MCQ": 24,
+    "numeric": 2,
+    "coding": 3
+   },
+   "exam": {
+    "C1": 5,
+    "MS": 1
+   },
+   "exam_xp": 16.0
+  },
+  "2.5": {
+   "questions": 8,
+   "xp": 35.33333333333333,
+   "types": {
+    "MCQ": 7,
+    "numeric": 1
+   },
+   "exam": {
+    "C1": 1,
+    "MS": 3
+   },
+   "exam_xp": 18.0
+  },
+  "3.2": {
+   "questions": 22,
+   "xp": 110.28571428571429,
+   "types": {
+    "MCQ": 18,
+    "numeric": 2,
+    "coding": 2
+   },
+   "exam": {
+    "C1": 4,
+    "MS": 3
+   },
+   "exam_xp": 22.0
+  },
+  "3.1": {
+   "questions": 7,
+   "xp": 72.71428571428572,
+   "types": {
+    "MCQ": 5,
+    "coding": 2
+   },
+   "exam": {
+    "C1": 3,
+    "MS": 1
+   },
+   "exam_xp": 9.0
+  },
+  "3.3": {
+   "questions": 19,
+   "xp": 83.0,
+   "types": {
+    "MCQ": 18,
+    "coding": 1
+   },
+   "exam": {
+    "C1": 3,
+    "MS": 3
+   },
+   "exam_xp": 15.0
+  },
+  "3.4": {
+   "questions": 16,
+   "xp": 124.0,
+   "types": {
+    "MCQ": 14,
+    "coding": 2
+   },
+   "exam": {
+    "MS": 1
+   },
+   "exam_xp": 4.0
+  },
+  "3.5": {
+   "questions": 19,
+   "xp": 74.0,
+   "types": {
+    "MCQ": 17,
+    "numeric": 1,
+    "coding": 1
+   },
+   "exam": {
+    "MS": 2
+   },
+   "exam_xp": 10.0
+  },
+  "4.1": {
+   "questions": 10,
+   "xp": 75.5,
+   "types": {
+    "MCQ": 7,
+    "coding": 3
+   },
+   "exam": {
+    "MS": 1
+   },
+   "exam_xp": 2.0
+  },
+  "4.2": {
+   "questions": 3,
+   "xp": 24.5,
+   "types": {
+    "MCQ": 2,
+    "coding": 1
+   },
+   "exam": {},
+   "exam_xp": 0.0
+  },
+  "5.1": {
+   "questions": 22,
+   "xp": 118.57142857142858,
+   "types": {
+    "MCQ": 20,
+    "coding": 2
+   },
+   "exam": {
+    "MS": 1
+   },
+   "exam_xp": 40.0
+  },
+  "5.2": {
+   "questions": 18,
+   "xp": 177.42857142857142,
+   "types": {
+    "MCQ": 17,
+    "coding": 1
+   },
+   "exam": {
+    "MS": 2
+   },
+   "exam_xp": 126.0
+  },
+  "6.1": {
+   "questions": 12,
+   "xp": 84.0,
+   "types": {
+    "MCQ": 10,
+    "coding": 2
+   },
+   "exam": {},
+   "exam_xp": 0.0
+  },
+  "6.4": {
+   "questions": 10,
+   "xp": 46.00000000000001,
+   "types": {
+    "MCQ": 10
+   },
+   "exam": {},
+   "exam_xp": 0.0
+  },
+  "5.3": {
+   "questions": 1,
+   "xp": 6.0,
+   "types": {
+    "MCQ": 1
+   },
+   "exam": {
+    "MS": 1
+   },
+   "exam_xp": 6.0
+  },
+  "6.2": {
+   "questions": 1,
+   "xp": 40.0,
+   "types": {
+    "coding": 1
+   },
+   "exam": {},
+   "exam_xp": 0.0
+  }
+ }
+}

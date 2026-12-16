@@ -1,6 +1,6 @@
 """Classify every AML question to a topic-map sub-topic and count questions, XP and types.
 
-Usage: python3 -I freq.py <vault_dir>
+Usage: python3 -I tools/freq.py portal
 Prints a markdown table (sub-topic | questions | XP | types | exam questions) and writes
 freq_output.json next to this script.
 
@@ -17,7 +17,7 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-RAW = os.path.dirname(HERE)
+RAW = os.path.join(os.path.dirname(HERE), "portal")  # portal/data holds the raw JSON
 
 SUBTOPICS = {
     "1.1": "AI, ML & Types of Learning",
@@ -149,7 +149,7 @@ def label(rel):
 
 
 def link(rel, pipe="|"):
-    return f"[[{rel[:-3]}{pipe}{label(rel)}]]"
+    return f"[[portal/{rel[:-3]}{pipe}{label(rel)}]]"
 
 
 def expand(spec):

@@ -1,6 +1,6 @@
 # AML — Course Outline (Handbook)
 
-Clean copy of the course handbook pages in [[syllabus/AML_Syllabus_Advanced_Machine_Learning.pdf|AML_Syllabus_Advanced_Machine_Learning.pdf]]. For the mid-sem topic list and the end-sem exam pattern, see [[AML_Exam_Pattern_and_Chat_Material]]. For how the topics map to lectures, notes and practice, see [[AML_Topic_Map]].
+Clean copy of the course handbook pages in [[faculty/syllabus/AML_Syllabus_Advanced_Machine_Learning.pdf|AML_Syllabus_Advanced_Machine_Learning.pdf]]. For the mid-sem topic list and the end-sem exam pattern, see [[AML_Exam_Pattern_and_Chat_Material]]. For how the topics map to lectures, notes and practice, see [[AML_Topic_Map]].
 
 ## 1. Course details
 

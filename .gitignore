@@ -3,4 +3,4 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 # over GitHub's 100 MB file limit
-AML/notes/Combined.pdf
+portal/notes/Combined.pdf

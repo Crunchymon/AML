@@ -5,14 +5,14 @@ Usage: python3 -I fetch_notes.py <subject_dir> <SUBJ> <download_tmp_dir>
   lab lectures Lab_Lecture_NN_..., whiteboards Lecture_NN_Whiteboard.pdf.
 - If a download is byte-identical (md5) to a PDF already in notes/, the existing file is renamed
   to the portal name instead of keeping two copies.
-- Writes _raw/data/notes_manifest.json: lecture number, title, date, portal url, files.
+- Writes portal/data/notes_manifest.json: lecture number, title, date, portal url, files.
 """
 import hashlib, json, os, re, subprocess, sys
 
 root, S, tmp = sys.argv[1], sys.argv[2], sys.argv[3]
-notes = os.path.join(root, S, "notes")
-cfg = json.load(open(os.path.join(root, "_raw", "config.json")))
-data = json.load(open(os.path.join(root, "_raw", "data", f"{S.lower()}_lectures.json")))
+notes = os.path.join(root, "portal", "notes")
+cfg = json.load(open(os.path.join(root, "tools", "config.json")))
+data = json.load(open(os.path.join(root, "portal", "data", f"{S.lower()}_lectures.json")))
 os.makedirs(tmp, exist_ok=True)
 
 
@@ -98,7 +98,7 @@ for subj in cfg["subjects"]:
             entry["files"].append(fname)
         manifest.append(entry)
 
-json.dump(manifest, open(os.path.join(root, "_raw", "data", "notes_manifest.json"), "w"), indent=1)
+json.dump(manifest, open(os.path.join(root, "portal", "data", "notes_manifest.json"), "w"), indent=1)
 print(f"new {len(new)}, renamed {len(renamed)}, already there {len(skipped)}")
 for x in renamed:
     print("  renamed", x)

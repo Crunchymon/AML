@@ -11,11 +11,11 @@ Advanced Machine Learning (AML - E + AML Lab 1 - E), CSA333, 2024 batch, Semeste
 - The italic line under each sub-topic says where to study and practise it:
   - **Lec** = main-course lecture number on the portal, oldest first (each number links to that lecture)
   - **Lab** = lab lecture number on the portal (AML Lab 1 - E)
-  - **Notes** = files in `../notes/`, named after the portal lecture they're attached to. `Combined.pdf` is your own merged copy. The whiteboard notes are handwritten, and several lectures have no notes.
+  - **Notes** = files in `portal/notes/`, named after the portal lecture they're attached to. `Combined.pdf` is your own merged copy. The whiteboard notes are handwritten, and several lectures have no notes.
   - **Exams** = which exam covers it: C1 = Contest 1, MS = Mid Sem, ES = End Sem
-  - **Practice** = files in `../quizzes/`, `../contests/`, `../assignments/`. Each links back to the original question on the portal.
+  - **Practice** = files in `portal/quizzes/`, `portal/contests/`, `portal/assignments/`. Each links back to the original question on the portal.
 
-**Sources:** [[syllabus/AML_Syllabus|AML_Syllabus.md]] (handbook outline; PDF: [[syllabus/AML_Syllabus_Advanced_Machine_Learning.pdf|AML_Syllabus_Advanced_Machine_Learning.pdf]]), the portal lecture titles and topic tags, the lecture notes, and every quiz, contest and assignment question.
+**Sources:** [[derived/syllabus/AML_Syllabus|AML_Syllabus.md]] (handbook outline; PDF: [[faculty/syllabus/AML_Syllabus_Advanced_Machine_Learning.pdf|AML_Syllabus_Advanced_Machine_Learning.pdf]]), the portal lecture titles and topic tags, the lecture notes, and every quiz, contest and assignment question.
 
 **Exam coverage at a glance**
 
@@ -35,7 +35,7 @@ This coverage is inferred from each paper's date, the lecture dates and the ques
 Handbook week 1 (and the life-cycle half of weeks 2–3).
 
 ### 1.1 AI, ML & Types of Learning
-*Lec [1](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1303zh226qdh), [2](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/bt881vtvp90x) · Lab [1](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/v261j8hqs9v6), [2](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/x9hy5ibr5ptc) · Notes: [[notes/Lecture_01_Whiteboard.pdf|Lecture_01_Whiteboard]] · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_01_Semi_Supervised_Learning|Quiz_01]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]]*
+*Lec [1](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1303zh226qdh), [2](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/bt881vtvp90x) · Lab [1](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/v261j8hqs9v6), [2](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/x9hy5ibr5ptc) · Notes: [[portal/notes/Lecture_01_Whiteboard.pdf|Lecture_01_Whiteboard]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_01_Semi_Supervised_Learning|Quiz_01]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]]*
 - Programming paradigms: traditional programming (rules + data → answers) vs ML (data + answers → rules)
 - AI ⊃ ML ⊃ Deep Learning
 - Learning paradigms: supervised (labelled data), unsupervised (unlabelled), semi-supervised, reinforcement learning
@@ -44,7 +44,7 @@ Handbook week 1 (and the life-cycle half of weeks 2–3).
 - Feature types: numerical (discrete, continuous) vs categorical (nominal, ordinal)
 
 ### 1.2 The ML Project Life Cycle
-*Lec [1](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1303zh226qdh), [2](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/bt881vtvp90x), [3](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/p3secgk815ke) · Lab [4](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/9zhfg7o1n705) · Notes: [[notes/Lecture_01_Whiteboard.pdf|Lecture_01_Whiteboard]] · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_01_Semi_Supervised_Learning|Quiz_01]], [[quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA|Quiz_02]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]]*
+*Lec [1](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1303zh226qdh), [2](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/bt881vtvp90x), [3](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/p3secgk815ke) · Lab [4](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/9zhfg7o1n705) · Notes: [[portal/notes/Lecture_01_Whiteboard.pdf|Lecture_01_Whiteboard]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_01_Semi_Supervised_Learning|Quiz_01]], [[portal/quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA|Quiz_02]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]]*
 - Phases: problem definition (measurable target, success metric, resource limits) → data collection → EDA → preprocessing → feature engineering → model selection → hyperparameter tuning → training → testing → deployment
 - Parameters (learned weights) vs hyperparameters (learning rate, epochs, λ)
 - Train / validation / test split; tuning on the test set destroys its independence
@@ -53,7 +53,7 @@ Handbook week 1 (and the life-cycle half of weeks 2–3).
 - Business judgement on a metric: is a small MAE gain worth the training cost?
 
 ### 1.3 EDA & Data Preprocessing — Missing Values, Outliers, Encoding, Scaling, Leakage
-*Lec [3](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/p3secgk815ke) · Lab [3](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/0c4y7o1x6s8v), [4](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/9zhfg7o1n705) · Notes: none on the portal · Exams: C1, MS, ES · Practice: [[quizzes/Lab_Quiz_01_Feature_Selection|Lab_Quiz_01]], [[quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA|Quiz_02]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_01_Python_Exploratory_Data_Analysis_EDA_Handling_miss|Lab_01]], [[assignments/Lab_02_Python_Exploratory_Data_Analysis_EDA_Handling_miss_part2|Lab_02]], [[assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2|Lab_04]]*
+*Lec [3](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/p3secgk815ke) · Lab [3](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/0c4y7o1x6s8v), [4](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/9zhfg7o1n705) · Notes: none on the portal · Exams: C1, MS, ES · Practice: [[portal/quizzes/Lab_Quiz_01_Feature_Selection|Lab_Quiz_01]], [[portal/quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA|Quiz_02]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_01_Python_Exploratory_Data_Analysis_EDA_Handling_miss|Lab_01]], [[portal/assignments/Lab_02_Python_Exploratory_Data_Analysis_EDA_Handling_miss_part2|Lab_02]], [[portal/assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2|Lab_04]]*
 - Univariate, bivariate and multivariate analysis
 - Missing values: deletion vs imputation (mean; median for skewed data with outliers; mode for categoricals)
 - Duplicate rows, inconsistent data, outlier detection (IQR)
@@ -71,7 +71,7 @@ Handbook week 1 (and the life-cycle half of weeks 2–3).
 Handbook weeks 2–3: SLR and MLR with OLS, gradient descent, and the MAE/MSE/R² evaluation the labs ask for. Classification metrics were taught in the same lecture block (Lec 9), so they sit here.
 
 ### 2.1 Simple Linear Regression — Ordinary Least Squares
-*Lec [4](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/szm5gwqxb47j) · Lab [5](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jags7itrozwi) · Notes: [[notes/Lecture_04_Whiteboard.pdf|Lecture_04_Whiteboard]] · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_03_Linear_Regression|Quiz_03]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2|Lab_04]]*
+*Lec [4](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/szm5gwqxb47j) · Lab [5](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jags7itrozwi) · Notes: [[portal/notes/Lecture_04_Whiteboard.pdf|Lecture_04_Whiteboard]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_03_Linear_Regression|Quiz_03]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2|Lab_04]]*
 - Residual (error): vertical gap between a point and the line
 - Squared vs absolute error loss; squared loss is pulled harder by outliers
 - OLS derivation: ∂E/∂c = 0 gives c = ȳ − m·x̄; substitute it back, then solve ∂E/∂m = 0
@@ -82,7 +82,7 @@ Handbook weeks 2–3: SLR and MLR with OLS, gradient descent, and the MAE/MSE/R�
 - Lab skill: SLR / OLS from scratch in NumPy
 
 ### 2.2 Multiple Linear Regression — the Normal Equation
-*Lec [5](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/rwtqhzs5g6ty) · Lab [6](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/yl2szvh0sl9w) · Notes: [[notes/Lecture_05_Whiteboard.pdf|Lecture_05_Whiteboard]] · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_04_Multiple_Linear_Regression|Quiz_04]], [[quizzes/Quiz_05_Gradient_Descent|Quiz_05]], [[quizzes/Quiz_08_Model_Tuning|Quiz_08]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2|Lab_04]]*
+*Lec [5](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/rwtqhzs5g6ty) · Lab [6](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/yl2szvh0sl9w) · Notes: [[portal/notes/Lecture_05_Whiteboard.pdf|Lecture_05_Whiteboard]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_04_Multiple_Linear_Regression|Quiz_04]], [[portal/quizzes/Quiz_05_Gradient_Descent|Quiz_05]], [[portal/quizzes/Quiz_08_Model_Tuning|Quiz_08]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2|Lab_04]]*
 - Model ŷ = w₀ + w₁x₁ + … + wₚxₚ = Xw; p features → p + 1 parameters
 - "Linear" means linear in the parameters
 - Design matrix X is n × (p+1) with a column of 1s; XᵀX is (p+1) × (p+1) and symmetric
@@ -94,7 +94,7 @@ Handbook weeks 2–3: SLR and MLR with OLS, gradient descent, and the MAE/MSE/R�
 - Lab skill: MLR with scikit-learn (intercept, coefficients, prediction)
 
 ### 2.3 Gradient Descent — Batch, Stochastic & Mini-batch
-*Lec [6](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/w3iz9pfys852), [7](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/t683e750lm24) · Lab [6](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/yl2szvh0sl9w), [7](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/857fn3uo7sx3), [8](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nmm4ke3zk3iu) · Notes: [[notes/Lecture_06_Whiteboard.pdf|Lecture_06_Whiteboard]], [[notes/Lecture_07_Whiteboard.pdf|Lecture_07_Whiteboard]] · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA|Quiz_02]], [[quizzes/Quiz_05_Gradient_Descent|Quiz_05]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_03_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc|Lab_03]], [[assignments/Lab_05_Stochastic_Gradient_Descent_Mini_batch_Gradient_De|Lab_05]], [[assignments/Lab_06_Stochastic_Gradient_Descent_Mini_batch_Gradient_De_part2|Lab_06]]*
+*Lec [6](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/w3iz9pfys852), [7](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/t683e750lm24) · Lab [6](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/yl2szvh0sl9w), [7](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/857fn3uo7sx3), [8](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nmm4ke3zk3iu) · Notes: [[portal/notes/Lecture_06_Whiteboard.pdf|Lecture_06_Whiteboard]], [[portal/notes/Lecture_07_Whiteboard.pdf|Lecture_07_Whiteboard]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA|Quiz_02]], [[portal/quizzes/Quiz_05_Gradient_Descent|Quiz_05]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_03_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc|Lab_03]], [[portal/assignments/Lab_05_Stochastic_Gradient_Descent_Mini_batch_Gradient_De|Lab_05]], [[portal/assignments/Lab_06_Stochastic_Gradient_Descent_Mini_batch_Gradient_De_part2|Lab_06]]*
 - Gradient, optimization, update rule θ ← θ − α∇L
 - Vectorised BGD for MSE: ∇L = (2/m)Xᵀ(Xθ − y); all parameters updated simultaneously from the old values
 - One epoch in order: initialise → predict → residuals → gradient → update → repeat
@@ -109,7 +109,7 @@ Handbook weeks 2–3: SLR and MLR with OLS, gradient descent, and the MAE/MSE/R�
 - Lab skill: BGD, SGD and mini-batch GD from scratch; loss curves for each
 
 ### 2.4 Regression Metrics — MAE, MSE, RMSE, MAPE, R² & Adjusted R²
-*Lec [8](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/p2gjzz1dnf6e), [9](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/x6lnxohaacgc) · Lab [8](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nmm4ke3zk3iu), [9](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/bbvue9qot73n), [10](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/c6s3jkfmuahe) · Notes: [[notes/Lecture_08_Whiteboard.pdf|Lecture_08_Whiteboard]] · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_06_Evaluation_Metrics|Quiz_06]], [[quizzes/Quiz_07_Adjusted_R_Squared_Score|Quiz_07]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2|Lab_04]], [[assignments/Lab_07_Evaluation_Metrics_Regression_Metrics_Mean_Absolut|Lab_07]], [[assignments/Lab_08_Evaluation_Metrics_Regression_Metrics_Mean_Absolut_part2|Lab_08]]*
+*Lec [8](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/p2gjzz1dnf6e), [9](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/x6lnxohaacgc) · Lab [8](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nmm4ke3zk3iu), [9](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/bbvue9qot73n), [10](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/c6s3jkfmuahe) · Notes: [[portal/notes/Lecture_08_Whiteboard.pdf|Lecture_08_Whiteboard]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_06_Evaluation_Metrics|Quiz_06]], [[portal/quizzes/Quiz_07_Adjusted_R_Squared_Score|Quiz_07]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_04_Gradient_Batch_Gradient_Descent_Learning_Rate_Epoc_part2|Lab_04]], [[portal/assignments/Lab_07_Evaluation_Metrics_Regression_Metrics_Mean_Absolut|Lab_07]], [[portal/assignments/Lab_08_Evaluation_Metrics_Regression_Metrics_Mean_Absolut_part2|Lab_08]]*
 - Why metrics: a numerical language for judging predictions
 - MAE = (1/n)Σ|yᵢ − ŷᵢ|; the absolute value stops positive and negative errors cancelling
 - MSE and RMSE: squaring amplifies large errors and outliers; MSE is in squared units
@@ -121,7 +121,7 @@ Handbook weeks 2–3: SLR and MLR with OLS, gradient descent, and the MAE/MSE/R�
 - Lab skill: regression metrics calculator from scratch and with scikit-learn
 
 ### 2.5 Classification Metrics — Confusion Matrix, Precision, Recall, F1 & Thresholds
-*Lec [9](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/x6lnxohaacgc) · Lab [10](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/c6s3jkfmuahe), [11](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/6hfatuswqt8r) · Notes: none on the portal · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_07_Adjusted_R_Squared_Score|Quiz_07]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_19_CART_Algorithm_Gini_Index_Entropy_in_DT_Handling_O|Lab_19]]*
+*Lec [9](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/x6lnxohaacgc) · Lab [10](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/c6s3jkfmuahe), [11](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/6hfatuswqt8r) · Notes: none on the portal · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_07_Adjusted_R_Squared_Score|Quiz_07]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_19_CART_Algorithm_Gini_Index_Entropy_in_DT_Handling_O|Lab_19]]*
 - Confusion matrix: TP, FP, FN, TN
 - Accuracy, and why it misleads on imbalanced or cost-sensitive problems
 - Precision, recall, F1 score, including per-class F1 from a multiclass confusion matrix
@@ -136,7 +136,7 @@ Handbook weeks 2–3: SLR and MLR with OLS, gradient descent, and the MAE/MSE/R�
 Handbook weeks 4–5.
 
 ### 3.1 Polynomial Regression & Linear Regression Assumptions
-*Lec [9](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/x6lnxohaacgc), [10](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/piltf0h2c6xj) · Lab [11](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/6hfatuswqt8r) · Notes: [[notes/Lecture_10_Polynomial_Regression_and_LR_Assumptions.pdf|Lecture_10_Polynomial_Regression_and_LR_Assumptions]] · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_05_Gradient_Descent|Quiz_05]], [[quizzes/Quiz_08_Model_Tuning|Quiz_08]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_09_Polynomial_Regression_Linear_regression_assumption|Lab_09]]*
+*Lec [9](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/x6lnxohaacgc), [10](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/piltf0h2c6xj) · Lab [11](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/6hfatuswqt8r) · Notes: [[portal/notes/Lecture_10_Polynomial_Regression_and_LR_Assumptions.pdf|Lecture_10_Polynomial_Regression_and_LR_Assumptions]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_05_Gradient_Descent|Quiz_05]], [[portal/quizzes/Quiz_08_Model_Tuning|Quiz_08]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_09_Polynomial_Regression_Linear_regression_assumption|Lab_09]]*
 - Polynomial regression: add x², x³, x₁x₂ as columns; the model stays linear in its parameters
 - Feature transformation
 - Linear regression assumptions: linearity (in parameters), independence of errors (lag-1 residual correlation), homoscedasticity (constant residual spread), normality of residuals (not of inputs), no severe multicollinearity
@@ -145,7 +145,7 @@ Handbook weeks 4–5.
 - Lab skill: linear vs degree-2 polynomial fit compared on R² and MSE
 
 ### 3.2 Bias–Variance Tradeoff, Overfitting & Cross-Validation
-*Lec [10](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/piltf0h2c6xj) · Lab [11](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/6hfatuswqt8r) · Notes: [[notes/Lecture_10_Polynomial_Regression_and_LR_Assumptions.pdf|Lecture_10_Polynomial_Regression_and_LR_Assumptions]] · Exams: C1, MS, ES · Practice: [[quizzes/Quiz_08_Model_Tuning|Quiz_08]], [[quizzes/Quiz_11_Regularization|Quiz_11]], [[quizzes/Quiz_12_Time_Series_Modelling|Quiz_12]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_10_Polynomial_Regression_Linear_regression_assumption_part2|Lab_10]]*
+*Lec [10](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/piltf0h2c6xj) · Lab [11](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/6hfatuswqt8r) · Notes: [[portal/notes/Lecture_10_Polynomial_Regression_and_LR_Assumptions.pdf|Lecture_10_Polynomial_Regression_and_LR_Assumptions]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Quiz_08_Model_Tuning|Quiz_08]], [[portal/quizzes/Quiz_11_Regularization|Quiz_11]], [[portal/quizzes/Quiz_12_Time_Series_Modelling|Quiz_12]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_10_Polynomial_Regression_Linear_regression_assumption_part2|Lab_10]]*
 - Population true function f(x), noise ε with E(ε) = 0 and Var(ε) = E(ε²) = σ² (irreducible error, white noise)
 - Model estimator; Bias = E[f̂(x)] − f(x); variance = spread of f̂ across training samples
 - Bias–variance decomposition: MSE = Bias² + Variance + σ²
@@ -158,7 +158,7 @@ Handbook weeks 4–5.
 - Lab skill: train vs test MSE to diagnose under/overfitting; high-degree polynomial overfitting
 
 ### 3.3 Feature Selection — Filter, Wrapper & Embedded Methods
-*Lec [11](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/qa41z5f4vjqa) · Lab [12](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jbl7agfpfy55) · Notes: [[notes/Lecture_11_Feature_Selection.pdf|Lecture_11_Feature_Selection]] · Exams: C1, MS, ES · Practice: [[quizzes/Lab_Quiz_01_Feature_Selection|Lab_Quiz_01]], [[quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA|Quiz_02]], [[quizzes/Quiz_09_Feature_Selection|Quiz_09]], [[contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_11_Feature_Selection_Curse_of_Dimensionality_Filter_M|Lab_11]]*
+*Lec [11](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/qa41z5f4vjqa) · Lab [12](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jbl7agfpfy55) · Notes: [[portal/notes/Lecture_11_Feature_Selection.pdf|Lecture_11_Feature_Selection]] · Exams: C1, MS, ES · Practice: [[portal/quizzes/Lab_Quiz_01_Feature_Selection|Lab_Quiz_01]], [[portal/quizzes/Quiz_02_Python_Exploratory_Data_Analysis_EDA|Quiz_02]], [[portal/quizzes/Quiz_09_Feature_Selection|Quiz_09]], [[portal/contests/Advanced_Machine_Learning_Contest_1_2024_Batch|Contest_1]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_11_Feature_Selection_Curse_of_Dimensionality_Filter_M|Lab_11]]*
 - Feature selection (keep a subset of original columns) vs feature extraction (build new columns)
 - Curse of dimensionality: b bins per feature → bᵖ cells
 - Filter methods: variance threshold (remove when Var < τ), Pearson correlation with the target, removing duplicate or highly correlated features
@@ -171,7 +171,7 @@ Handbook weeks 4–5.
 - Lab skill: RFE, sequential forward/backward selection and SelectFromModel on California Housing
 
 ### 3.4 Principal Component Analysis
-*Lec [12](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/8yukc1k7824w) · Lab [13](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/klwm6n7blidv), [14](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/y5go3tepnsnx) · Notes: [[notes/Lecture_12_PCA.pdf|Lecture_12_PCA]] · Exams: MS, ES · Practice: [[quizzes/Quiz_10_Feature_Extraction|Quiz_10]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_12_Feature_Selection_Curse_of_Dimensionality_Filter_M_part2|Lab_12]], [[assignments/Lab_13_Principal_Component_Analysis_PCA_Orthogonality_Cov|Lab_13]]*
+*Lec [12](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/8yukc1k7824w) · Lab [13](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/klwm6n7blidv), [14](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/y5go3tepnsnx) · Notes: [[portal/notes/Lecture_12_PCA.pdf|Lecture_12_PCA]] · Exams: MS, ES · Practice: [[portal/quizzes/Quiz_10_Feature_Extraction|Quiz_10]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_12_Feature_Selection_Curse_of_Dimensionality_Filter_M_part2|Lab_12]], [[portal/assignments/Lab_13_Principal_Component_Analysis_PCA_Orthogonality_Cov|Lab_13]]*
 - PCA builds new axes (linear combinations) instead of choosing original columns
 - Centering X_c = X − 1μᵀ; standardise when scales differ, or the large-range feature dominates PC1
 - Covariance matrix S (symmetric, S_jk = S_kj); projection z = uᵀx; Var(z) = uᵀSu
@@ -183,7 +183,7 @@ Handbook weeks 4–5.
 - Lab skill: PCA from scratch; choosing n_components for a variance target; PCA before logistic regression
 
 ### 3.5 Regularization — Ridge (L2) & Lasso (L1)
-*Lec [13](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/vtuj0h6ugjzm) · Lab [14](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/y5go3tepnsnx), [15](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jdbi0hmoyqe5) · Notes: [[notes/Lecture_13_Regularization_Techniques.pdf|Lecture_13_Regularization_Techniques]] · Exams: MS, ES · Practice: [[quizzes/Quiz_11_Regularization|Quiz_11]], [[quizzes/Quiz_13_Classification_Models|Quiz_13]], [[quizzes/Quiz_14_Binary_Cross_Entropy|Quiz_14]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_14_Scree_Plot_Regularization_Ridge_Regression_Lasso_R|Lab_14]]*
+*Lec [13](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/vtuj0h6ugjzm) · Lab [14](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/y5go3tepnsnx), [15](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/jdbi0hmoyqe5) · Notes: [[portal/notes/Lecture_13_Regularization_Techniques.pdf|Lecture_13_Regularization_Techniques]] · Exams: MS, ES · Practice: [[portal/quizzes/Quiz_11_Regularization|Quiz_11]], [[portal/quizzes/Quiz_13_Classification_Models|Quiz_13]], [[portal/quizzes/Quiz_14_Binary_Cross_Entropy|Quiz_14]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_14_Scree_Plot_Regularization_Ridge_Regression_Lasso_R|Lab_14]]*
 - Overfitting as high variance; regularization adds a penalty term to the loss
 - Ridge (L2): loss + λΣw²; SLR slope m = Σ(xᵢ − x̄)(yᵢ − ȳ) / [Σ(xᵢ − x̄)² + λ]
 - λ sets penalty strength: large λ shrinks coefficients toward zero and underfits; tune λ on validation data
@@ -202,7 +202,7 @@ Handbook weeks 4–5.
 Handbook week 6.
 
 ### 4.1 Time Series Foundations — Components, Lags, ACF & PACF
-*Lec [14](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/gey9r66m2fsi) · Lab [16](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/4ai48u0b5py0) · Notes: [[notes/Lecture_14_Time_Series_Analysis.pdf|Lecture_14_Time_Series_Analysis]] · Exams: MS, ES · Practice: [[quizzes/Quiz_12_Time_Series_Modelling|Quiz_12]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_15_Time_Series_Modelling_Time_Series_Data_Time_Series|Lab_15]], [[assignments/Lab_16_Time_Series_Modelling_Time_Series_Data_Time_Series_part2|Lab_16]]*
+*Lec [14](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/gey9r66m2fsi) · Lab [16](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/4ai48u0b5py0) · Notes: [[portal/notes/Lecture_14_Time_Series_Analysis.pdf|Lecture_14_Time_Series_Analysis]] · Exams: MS, ES · Practice: [[portal/quizzes/Quiz_12_Time_Series_Modelling|Quiz_12]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_15_Time_Series_Modelling_Time_Series_Data_Time_Series|Lab_15]], [[portal/assignments/Lab_16_Time_Series_Modelling_Time_Series_Data_Time_Series_part2|Lab_16]]*
 - Classical ML assumes IID rows; time series rows are ordered and dependent
 - Random K-fold trains on the future; use time-ordered splits
 - Components: trend, seasonality, noise; decomposition
@@ -214,7 +214,7 @@ Handbook week 6.
 - Lab skill: decomposition and variance explained by trend vs seasonality
 
 ### 4.2 Forecasting with AR & MA Models
-*Lec [14](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/gey9r66m2fsi) · Lab [16](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/4ai48u0b5py0), [17](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/vjc42sfx7925) · Notes: [[notes/Lecture_14_Time_Series_Analysis.pdf|Lecture_14_Time_Series_Analysis]] · Exams: MS, ES · Practice: [[quizzes/Quiz_12_Time_Series_Modelling|Quiz_12]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_15_Time_Series_Modelling_Time_Series_Data_Time_Series|Lab_15]]*
+*Lec [14](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/gey9r66m2fsi) · Lab [16](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/4ai48u0b5py0), [17](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/vjc42sfx7925) · Notes: [[portal/notes/Lecture_14_Time_Series_Analysis.pdf|Lecture_14_Time_Series_Analysis]] · Exams: MS, ES · Practice: [[portal/quizzes/Quiz_12_Time_Series_Modelling|Quiz_12]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_15_Time_Series_Modelling_Time_Series_Data_Time_Series|Lab_15]]*
 - AR(p): yₜ = c + φ₁yₜ₋₁ + … + φₚyₜ₋ₚ + εₜ; choose p from the PACF; a huge p (e.g. 365) overfits
 - MA(q): yₜ = c + εₜ + θ₁εₜ₋₁ + … + θ_qεₜ₋q uses past shocks; choose q from the ACF
 - Differencing y′ₜ = yₜ − yₜ₋₁
@@ -228,7 +228,7 @@ Handbook week 6.
 Handbook week 7.
 
 ### 5.1 Logistic Regression — Sigmoid, Log-Odds & Decision Boundary
-*Lec [15](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/wz0zhsl0a7gg) · Lab [17](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/vjc42sfx7925) · Notes: [[notes/Lecture_15_Logistic_Regression.pdf|Lecture_15_Logistic_Regression]] · Exams: MS, ES · Practice: [[quizzes/Quiz_13_Classification_Models|Quiz_13]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[assignments/Lab_17_Moving_Average_MA_Model_Classification_Models_Logi|Lab_17]]*
+*Lec [15](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/wz0zhsl0a7gg) · Lab [17](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/vjc42sfx7925) · Notes: [[portal/notes/Lecture_15_Logistic_Regression.pdf|Lecture_15_Logistic_Regression]] · Exams: MS, ES · Practice: [[portal/quizzes/Quiz_13_Classification_Models|Quiz_13]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]], [[portal/assignments/Lab_17_Moving_Average_MA_Model_Classification_Models_Logi|Lab_17]]*
 - Why a raw linear score z = β₀ + β₁x₁ + … can't be a probability
 - Sigmoid p = 1/(1 + e^(−z)): increasing, bounded in (0, 1)
 - Threshold rule: ŷ = 1 when p ≥ t (usually 0.5)
@@ -240,7 +240,7 @@ Handbook week 7.
 - Lab skill: logistic regression with scikit-learn after train-only scaling; confusion matrix
 
 ### 5.2 MLE, Binary Cross-Entropy & Regularized Logistic Regression
-*Lec [15](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/wz0zhsl0a7gg), [16](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/maht6hxy6t91) · Lab [18](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/aqgunyirba51) · Notes: [[notes/Lecture_15_Logistic_Regression.pdf|Lecture_15_Logistic_Regression]], [[notes/Lecture_16_Logistic_Regresssion_Part_2.pdf|Lecture_16_Logistic_Regresssion_Part_2]] · Exams: MS, ES · Practice: [[quizzes/Quiz_13_Classification_Models|Quiz_13]], [[quizzes/Quiz_14_Binary_Cross_Entropy|Quiz_14]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]]*
+*Lec [15](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/wz0zhsl0a7gg), [16](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/maht6hxy6t91) · Lab [18](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/aqgunyirba51) · Notes: [[portal/notes/Lecture_15_Logistic_Regression.pdf|Lecture_15_Logistic_Regression]], [[portal/notes/Lecture_16_Logistic_Regresssion_Part_2.pdf|Lecture_16_Logistic_Regresssion_Part_2]] · Exams: MS, ES · Practice: [[portal/quizzes/Quiz_13_Classification_Models|Quiz_13]], [[portal/quizzes/Quiz_14_Binary_Cross_Entropy|Quiz_14]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]], [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]]*
 - Probability vs likelihood: what is fixed and what changes
 - MLE: choose the parameters that make the observed data most likely; likelihood = product of per-row probabilities
 - MLE of a Normal mean is the sample mean
@@ -252,7 +252,7 @@ Handbook week 7.
 - Lab skill: logistic regression trained with batch GD from scratch (clipped sigmoid, gradients for w and b)
 
 ### 5.3 Multiclass — One-vs-Rest & Softmax
-*Lec [16](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/maht6hxy6t91) · Lab [18](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/aqgunyirba51), [19](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/v1smut5d2stz), [20](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nojtub994x27), [21](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/mxe9nx9am5ak) · Notes: [[notes/Lecture_16_Logistic_Regresssion_Part_2.pdf|Lecture_16_Logistic_Regresssion_Part_2]] · Exams: MS, ES · Practice: [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]]*
+*Lec [16](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/maht6hxy6t91) · Lab [18](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/aqgunyirba51), [19](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/v1smut5d2stz), [20](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nojtub994x27), [21](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/mxe9nx9am5ak) · Notes: [[portal/notes/Lecture_16_Logistic_Regresssion_Part_2.pdf|Lecture_16_Logistic_Regresssion_Part_2]] · Exams: MS, ES · Practice: [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_2_MC|Mid_Sem_P2_MCQ]]*
 - Multiclass classification
 - One-vs-Rest: K binary classifiers, pick the most confident
 - Softmax (multinomial logistic regression): joint probabilities over mutually exclusive classes, categorical cross-entropy
@@ -265,7 +265,7 @@ Handbook week 7.
 Handbook weeks 8–9. Taught after the Mid Sem.
 
 ### 6.1 Decision Trees — CART, Gini & Entropy
-*Lec [17](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/ho5g733scw5q), [18](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/nwrzfh5nwudz), [19](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/jjqzghgb28n9), [20](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/gbrb4x7y1vad) · Lab [19](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/v1smut5d2stz), [20](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nojtub994x27), [21](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/mxe9nx9am5ak), [22](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/j3zvb0kzttf8), [23](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/hcvslkypr84p), [24](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/u906ddjbf2e7) · Notes: [[notes/Lecture_17_Decision_Trees_I.pdf|Lecture_17_Decision_Trees_I]], [[notes/Lecture_18_Decision_Trees_Part_2.pdf|Lecture_18_Decision_Trees_Part_2]] · Exams: ES · Practice: [[quizzes/Lab_Quiz_02_Multinomial_Logistic_Regression|Lab_Quiz_02]], [[quizzes/Lab_Quiz_03_CART_Algorithm|Lab_Quiz_03]], [[assignments/Lab_18_Multinomial_Logistic_Regression_Softmax_Function_T|Lab_18]], [[assignments/Lab_19_CART_Algorithm_Gini_Index_Entropy_in_DT_Handling_O|Lab_19]]*
+*Lec [17](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/ho5g733scw5q), [18](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/nwrzfh5nwudz), [19](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/jjqzghgb28n9), [20](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/gbrb4x7y1vad) · Lab [19](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/v1smut5d2stz), [20](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/nojtub994x27), [21](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/mxe9nx9am5ak), [22](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/j3zvb0kzttf8), [23](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/hcvslkypr84p), [24](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/u906ddjbf2e7) · Notes: [[portal/notes/Lecture_17_Decision_Trees_I.pdf|Lecture_17_Decision_Trees_I]], [[portal/notes/Lecture_18_Decision_Trees_Part_2.pdf|Lecture_18_Decision_Trees_Part_2]] · Exams: ES · Practice: [[portal/quizzes/Lab_Quiz_02_Multinomial_Logistic_Regression|Lab_Quiz_02]], [[portal/quizzes/Lab_Quiz_03_CART_Algorithm|Lab_Quiz_03]], [[portal/assignments/Lab_18_Multinomial_Logistic_Regression_Softmax_Function_T|Lab_18]], [[portal/assignments/Lab_19_CART_Algorithm_Gini_Index_Entropy_in_DT_Handling_O|Lab_19]]*
 - Tree structure: root, decision nodes, leaves, depth; a prediction follows one root-to-leaf path
 - CART: binary splits, greedy search over features and thresholds
 - Candidate thresholds are midpoints between sorted distinct feature values
@@ -277,7 +277,7 @@ Handbook weeks 8–9. Taught after the Mid Sem.
 - Lab skill: DecisionTreeClassifier on Iris and student data; accuracy, precision, recall, F1
 
 ### 6.2 Overfitting in Trees — Depth, Pruning & Feature Importance
-*Lec [21](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1segc85x7ff4) · Lab [22](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/j3zvb0kzttf8), [23](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/hcvslkypr84p), [24](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/u906ddjbf2e7) · Notes: [[notes/Lecture_18_Decision_Trees_Part_2.pdf|Lecture_18_Decision_Trees_Part_2]] · Exams: ES · Practice: [[quizzes/Lab_Quiz_02_Multinomial_Logistic_Regression|Lab_Quiz_02]], [[quizzes/Lab_Quiz_03_CART_Algorithm|Lab_Quiz_03]], [[assignments/Lab_19_CART_Algorithm_Gini_Index_Entropy_in_DT_Handling_O|Lab_19]]*
+*Lec [21](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1segc85x7ff4) · Lab [22](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/j3zvb0kzttf8), [23](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/hcvslkypr84p), [24](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/u906ddjbf2e7) · Notes: [[portal/notes/Lecture_18_Decision_Trees_Part_2.pdf|Lecture_18_Decision_Trees_Part_2]] · Exams: ES · Practice: [[portal/quizzes/Lab_Quiz_02_Multinomial_Logistic_Regression|Lab_Quiz_02]], [[portal/quizzes/Lab_Quiz_03_CART_Algorithm|Lab_Quiz_03]], [[portal/assignments/Lab_19_CART_Algorithm_Gini_Index_Entropy_in_DT_Handling_O|Lab_19]]*
 - A fully grown tree reaches zero training error but overfits
 - Controlling depth (max_depth) and leaf size
 - Pre-pruning vs post-pruning; cost-complexity pruning (handbook)
@@ -286,14 +286,14 @@ Handbook weeks 8–9. Taught after the Mid Sem.
 - Lab skill: sweep max_depth and pick the depth where test accuracy peaks
 
 ### 6.3 Ensembles — Bagging & Random Forest
-*Lec [21](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1segc85x7ff4), [22](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/am2nz8p07ta1) · Lab [25](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/gibxfkmghro0) · Notes: [[notes/Lecture_22_Ensemble_Part_1.pdf|Lecture_22_Ensemble_Part_1]] · Exams: ES · Practice: none on the portal yet*
+*Lec [21](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/1segc85x7ff4), [22](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/am2nz8p07ta1) · Lab [25](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/gibxfkmghro0) · Notes: [[portal/notes/Lecture_22_Ensemble_Part_1.pdf|Lecture_22_Ensemble_Part_1]] · Exams: ES · Practice: none on the portal yet*
 - Ensemble learning: combine many models to cut error
 - Bagging: bootstrap samples, aggregate by majority vote or average; reduces variance
 - Random Forest: bagging + a random feature subset at each split; feature importance
 - Bagging (parallel, variance) vs boosting (sequential, bias)
 
 ### 6.4 Boosting — Gradient Boosting
-*Lec [23](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/4le157nr9vtr) · Lab [25](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/gibxfkmghro0) · Notes: [[notes/Lecture_23_Ensemble_Boosting_Models.pdf|Lecture_23_Ensemble_Boosting_Models]] · Exams: ES · Practice: [[quizzes/Lab_Quiz_04_Ensemble_Models|Lab_Quiz_04]]*
+*Lec [23](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/4le157nr9vtr) · Lab [25](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/gibxfkmghro0) · Notes: [[portal/notes/Lecture_23_Ensemble_Boosting_Models.pdf|Lecture_23_Ensemble_Boosting_Models]] · Exams: ES · Practice: [[portal/quizzes/Lab_Quiz_04_Ensemble_Models|Lab_Quiz_04]]*
 - Boosting: models built in sequence, each correcting the current errors; earlier trees aren't refitted
 - Gradient boosting for regression: F₀ = mean of y, fit each tree to residuals (the negative gradient of ½(y − F)²), Fₘ = Fₘ₋₁ + α·Tₘ
 - Learning rate shrinks each correction: after m rounds the residual is (1 − α)ᵐ × the starting residual
@@ -308,7 +308,7 @@ Handbook weeks 8–9. Taught after the Mid Sem.
 Handbook week 10. Taught after the Mid Sem.
 
 ### 7.1 K-Means — Elbow Method, K-Means++ & Silhouette Score
-*Lec [24](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/y3hwqlafzde6), [25](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/j74qhi8zv8j7), [26](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/79xorqxwolad) · Lab [25](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/gibxfkmghro0) · Notes: [[notes/Lecture_24_K_Means.pdf|Lecture_24_K_Means]] · Exams: ES · Practice: none on the portal yet*
+*Lec [24](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/y3hwqlafzde6), [25](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/j74qhi8zv8j7), [26](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/79xorqxwolad) · Lab [25](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/gibxfkmghro0) · Notes: [[portal/notes/Lecture_24_K_Means.pdf|Lecture_24_K_Means]] · Exams: ES · Practice: none on the portal yet*
 - Clustering; hard vs soft clustering
 - K-Means: assign each point to the nearest centroid, recompute centroids as means, repeat until stable
 - Objective: WCSS (inertia)
@@ -319,7 +319,7 @@ Handbook week 10. Taught after the Mid Sem.
 - Lab skill: K-Means from scratch, tracking inertia
 
 ### 7.2 Density-Based Clustering — DBSCAN
-*Lec [25](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/j74qhi8zv8j7), [26](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/79xorqxwolad) · Lab [26](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/brkut4kj7dsv) · Notes: [[notes/Lecture_25_DBSCAN.pdf|Lecture_25_DBSCAN]] · Exams: ES · Practice: none on the portal yet*
+*Lec [25](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/j74qhi8zv8j7), [26](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/79xorqxwolad) · Lab [26](https://my.newtonschool.co/course/ikkfgdbw9xj4/lecture/brkut4kj7dsv) · Notes: [[portal/notes/Lecture_25_DBSCAN.pdf|Lecture_25_DBSCAN]] · Exams: ES · Practice: none on the portal yet*
 - Density-based clustering: ε (eps) neighbourhood and minPts
 - Core, border and noise points; density-reachable points form a cluster
 - Finds arbitrary-shaped clusters and labels outliers; no K needed
@@ -340,7 +340,7 @@ Handbook week 10. Taught after the Mid Sem.
 Handbook week 11.
 
 ### 8.1 End-to-End ML Pipeline
-*Lec [26](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/79xorqxwolad) · Notes: none on the portal · Exams: ES (projects) · Practice: [[contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]]*
+*Lec [26](https://my.newtonschool.co/course/pz6ryvtph9zi/lecture/79xorqxwolad) · Notes: none on the portal · Exams: ES (projects) · Practice: [[portal/contests/Advanced_Machine_Learning_Mid_Semester_Examination_Part_1_Co|Mid_Sem_P1_Coding]]*
 - One dataset end to end: cleaning → feature selection → modelling → evaluation
 - Fit every transform (impute, scale, encode, PCA) on training data only
 - Model-selection rationale across families (regression, time series/PCA, classification, clustering)
@@ -351,4 +351,4 @@ Handbook week 11.
 
 ## Not AML content
 
-[[assignments/AML_01_CN_lab_ALB_Section_E|AML_01]] is an AWS Application Load Balancer lab (Computer Networks) that the portal filed under AML - E. It isn't part of this syllabus.
+[[portal/assignments/AML_01_CN_lab_ALB_Section_E|AML_01]] is an AWS Application Load Balancer lab (Computer Networks) that the portal filed under AML - E. It isn't part of this syllabus.

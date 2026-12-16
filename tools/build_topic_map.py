@@ -1,7 +1,7 @@
 """Render syllabus/AML_Topic_Map.md from the structure below plus freq.py's question mapping.
 
-Usage: python3 -I build_topic_map.py <vault_dir>
-Lecture links come from _raw/data/lectures_table.md; Practice links from freq.py (every file with
+Usage: python3 -I tools/build_topic_map.py <repo_root> [--force]
+Lecture links come from portal/data/lectures_table.md; Practice links from freq.py (every file with
 a question classified, primarily or secondarily, to the sub-topic).
 """
 import os
@@ -11,7 +11,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import freq  # noqa: E402
 
-RAW = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "portal")
 
 
 def lecture_urls():
@@ -35,7 +35,7 @@ TOPICS = [
 ]
 
 # sub-topic -> (main lectures, lab lectures, notes files, exams, concepts)
-NOTE = "notes/{}.pdf"
+NOTE = "portal/notes/{}.pdf"
 SUB = {
 "1.1": ([1, 2], [1, 2], ["Lecture_01_Whiteboard"], "C1, MS, ES", [
     "Programming paradigms: traditional programming (rules + data → answers) vs ML (data + answers → rules)",
@@ -291,7 +291,7 @@ def lec_links(nums, urls):
 
 def render(vault):
     main_u, lab_u = lecture_urls()
-    rows = freq.classify(vault)
+    rows = freq.classify(os.path.join(vault, "portal"))
     prac = freq.practice_files(rows)
     out = []
     w = out.append
@@ -305,11 +305,11 @@ def render(vault):
     w("- The italic line under each sub-topic says where to study and practise it:")
     w("  - **Lec** = main-course lecture number on the portal, oldest first (each number links to that lecture)")
     w("  - **Lab** = lab lecture number on the portal (AML Lab 1 - E)")
-    w("  - **Notes** = files in `../notes/`, named after the portal lecture they're attached to. `Combined.pdf` is your own merged copy. The whiteboard notes are handwritten, and several lectures have no notes.")
+    w("  - **Notes** = files in `portal/notes/`, named after the portal lecture they're attached to. `Combined.pdf` is your own merged copy. The whiteboard notes are handwritten, and several lectures have no notes.")
     w("  - **Exams** = which exam covers it: C1 = Contest 1, MS = Mid Sem, ES = End Sem")
-    w("  - **Practice** = files in `../quizzes/`, `../contests/`, `../assignments/`. Each links back to the original question on the portal.")
+    w("  - **Practice** = files in `portal/quizzes/`, `portal/contests/`, `portal/assignments/`. Each links back to the original question on the portal.")
     w("")
-    w("**Sources:** [[syllabus/AML_Syllabus|AML_Syllabus.md]] (handbook outline; PDF: [[syllabus/AML_Syllabus_Advanced_Machine_Learning.pdf|AML_Syllabus_Advanced_Machine_Learning.pdf]]), the portal lecture titles and topic tags, the lecture notes, and every quiz, contest and assignment question.\n")
+    w("**Sources:** [[derived/syllabus/AML_Syllabus|AML_Syllabus.md]] (handbook outline; PDF: [[faculty/syllabus/AML_Syllabus_Advanced_Machine_Learning.pdf|AML_Syllabus_Advanced_Machine_Learning.pdf]]), the portal lecture titles and topic tags, the lecture notes, and every quiz, contest and assignment question.\n")
     w("**Exam coverage at a glance**\n")
     w("| Exam | Covers |")
     w("|---|---|")
@@ -342,13 +342,13 @@ def render(vault):
             w("")
     w("---\n")
     w("## Not AML content\n")
-    w("[[assignments/AML_01_CN_lab_ALB_Section_E|AML_01]] is an AWS Application Load Balancer lab (Computer Networks) that the portal filed under AML - E. It isn't part of this syllabus.")
+    w("[[portal/assignments/AML_01_CN_lab_ALB_Section_E|AML_01]] is an AWS Application Load Balancer lab (Computer Networks) that the portal filed under AML - E. It isn't part of this syllabus.")
     return "\n".join(out) + "\n"
 
 
 if __name__ == "__main__":
     vault = sys.argv[1]
-    path = os.path.join(vault, "syllabus", "AML_Topic_Map.md")
-    assert not os.path.exists(path) or "--force" in sys.argv, "exists; move it to _raw/old_build first or pass --force"
+    path = os.path.join(vault, "derived", "syllabus", "AML_Topic_Map.md")
+    assert not os.path.exists(path) or "--force" in sys.argv, "exists; move it to archive/old_build first or pass --force"
     open(path, "w").write(render(vault))
     print("wrote", path)
